@@ -1,16 +1,31 @@
-## Hi there 👋
+<h1 align="center">Kanofan</h1>
+<p align="center"><strong>ENGINEERING × GAME DEVELOPMENT</strong><br>Инженерия, системный геймдизайн и разработка приложений.</p>
 
-<!--
-**Kano8an/Kano8an** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🎲 Tavern Tales
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Главный проект в разработке** — виртуальный игровой стол для настольных ролевых игр.
+
+Цель — сделать вход в настольные RPG простым даже для новичков, а мастерам дать инструменты, которые освобождают время для живого рассказа.
+
+| Направление | Что важно |
+| :--- | :--- |
+| Игровой стол | Персонажи, правила, карты, тактические бои |
+| Мастер | Удобная подготовка и свобода импровизации |
+| Живой мир | Взаимодействия, последствия решений и атмосфера |
+| Сообщество | Реальные игровые тесты, открытая обратная связь |
+
+> **Статус:** активная разработка, подготовка новой тестовой сборки. Исходный код пока закрыт.
+
+## ⚙️ Чем занимаюсь
+
+- **Инженерное проектирование:** механизмы, CAD, 3D-моделирование и производство.
+- **Разработка продуктов:** инструменты, интерфейсы, автоматизация и прототипирование.
+- **Игровые системы:** механики настольных RPG, интерактивное окружение, удобство мастера и игроков.
+
+Мне интересно превращать сложные идеи в понятные, работающие решения.
+
+---
+
+<sub>Mechanical design engineer and indie developer. Currently building Tavern Tales, a virtual tabletop for tabletop RPGs. Interested in CAD, interactive systems and practical tools.</sub>
